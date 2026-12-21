@@ -1,0 +1,23 @@
+{
+  "name": "classroomcheckrepo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/duykhanh100203-sudo/ClassroomCheckRepo.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/duykhanh100203-sudo/ClassroomCheckRepo/issues"
+  },
+  "homepage": "https://github.com/duykhanh100203-sudo/ClassroomCheckRepo#readme",
+  "dependencies": {
+    "firebase-admin": "^14.7.0",
+    "googleapis": "^191.0.0"
+  }
+}
