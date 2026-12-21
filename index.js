@@ -1,12 +1,13 @@
 const { google } = require("googleapis");
-const admin = require("firebase-admin");
+const { initializeApp, cert } = require("firebase-admin/app");
+const { getFirestore, FieldValue } = require("firebase-admin/firestore");
 
 // 1. Kết nối Firebase Firestore bằng Service Account từ GitHub Secrets
 const serviceAccount = JSON.parse(process.env.FIREBASE_SERVICE_ACCOUNT);
-admin.initializeApp({
-  credential: admin.credential.cert(serviceAccount),
+initializeApp({
+  credential: cert(serviceAccount),
 });
-const db = admin.firestore();
+const db = getFirestore();
 
 // 2. Kết nối Google Classroom API
 const oauth2Client = new google.auth.OAuth2(
